@@ -73,7 +73,7 @@ I’m Aastik. I build Discord bots and automation tools, experiment with code, a
 
 <h2 align="center">🎧 What I'm Listening To</h2>
 
-<p align="center"><a href="https://open.spotify.com/user/31wougiwobg77wzr4d7jtxiriwku"><img src="https://img.shields.io/badge/Find%20me%20on-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Aastik Gupta on Spotify" /></a></p>
+<p align="center"><a href="https://open.spotify.com/user/31wougiwobg77wzr4d7jtxiriwku"><img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31wougiwobg77wzr4d7jtxiriwku" alt="Aastik Gupta’s recently played Spotify tracks" /></a></p>
 
 ---
 
