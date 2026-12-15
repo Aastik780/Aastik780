@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hey, I'm Aastik Gupta 👋</h1>
+<img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg" alt="Hey, I'm Aastik Gupta — colorful gradient banner" width="720" />
 
 **Discord bots · Automation · Creative projects**
 
