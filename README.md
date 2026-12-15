@@ -1,74 +1,88 @@
 <div align="center">
-  <h1>Hey, I'm Aastik Gupta 👋</h1>
-  <p>Developer building Discord bots, automation tools, and fun side quests.</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=E0245E&center=true&vCenter=true&width=700&height=60&lines=Hey+%F0%9F%91%8B+I'm+Aastik+Gupta;Discord+bots+%7C+Automation+%7C+Creative+projects" alt="Hey, I'm Aastik Gupta — Discord bots, automation, and creative projects" />
+
+**Developer building Discord bots, automation tools, and fun side quests.**
+
+<img src="https://img.shields.io/badge/Discord-Terror-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: Terror" />
+<a href="https://github.com/Aastik780"><img src="https://img.shields.io/badge/GitHub-Aastik780-E0245E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: Aastik780" /></a>
+<a href="https://open.spotify.com/user/31wougiwobg77wzr4d7jtxiriwku"><img src="https://img.shields.io/badge/Spotify-Aastik%20Gupta-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify: Aastik Gupta" /></a>
+<img src="https://komarev.com/ghpvc/?username=Aastik780&label=Profile+Views&color=8b0000&style=for-the-badge" alt="Profile views" />
+
 </div>
 
-<!-- Tech Stack Section (I Code With) -->
-<!-- 👀 Customization notes:
-     • To remove an icon: delete its entire <img> line.
-     • To add/replace: copy an <img> line, change the icon path (last part of URL) + alt text.
-     • Icons are served from jsDelivr CDN (verified working on GitHub READMEs).
-     • Icon path format: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/FOLDER/FILE.svg
----------------------------------------------------------------------------------->
+---
+
+<h2 align="center">👋 About Me</h2>
+
+I’m Aastik. I build Discord bots and automation tools, experiment with code, and edit creative videos. I like turning ideas into projects people can actually use.
+
+- 🔭 **Building:** Discord bots and automation tools
+- 🎮 **Made:** a [Pac-Man contribution graph](https://github.com/Aastik780/pac-man-contribution-graph)
+- 🎬 **Also into:** video editing and creative projects
+- 💬 **Ask me about:** bots, automation, and side projects
+
+---
+
+<h2 align="center">🛠️ I Code With</h2>
+
 <div align="center">
-  <h2>| I Code With</h2>
-  <p style="color:#888; font-size:0.9rem; margin:0.5rem 0;">Technologies I work with</p>
-
-  <!-- Responsive grid of tech icons -->
-  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(44px, 1fr)); gap:0.7rem; padding:0.5rem; justify-items:center; align-items:center;">
-    <!-- TypeScript -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" style="width:38px; height:38px;">
-    <!-- JavaScript -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" style="width:38px; height:38px;">
-    <!-- Python -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" style="width:38px; height:38px;">
-    <!-- Java -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" style="width:38px; height:38px;">
-    <!-- Next.js -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" style="width:38px; height:38px;">
-    <!-- Node.js -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" style="width:38px; height:38px;">
-    <!-- AWS (wordmark logo — wider) -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" style="width:56px; height:38px;">
-    <!-- Git -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" style="width:38px; height:38px;">
-    <!-- GitHub -->
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" style="width:38px; height:38px;">
-  </div>
-
-  <!-- ----------------------- ✅ Edit guide -----------------------
-       • Icon added/removed? Just copy or delete an <img> line above.
-       • New tech: find its icon at https://devicons.github.io → copy the path.
-  --------------------------------------------------------------- -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" height="40" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40" alt="GitHub" />
 </div>
 
+---
 
-## 🎮 Pac Man Contribution Graph
+<h2 align="center">✨ Fun Facts</h2>
 
-My GitHub contribution graph, but Pac-Man is eating it.
+<div align="center">
+<table>
+  <tr><td>🎮 I turned my GitHub contributions into a Pac-Man arcade.</td></tr>
+  <tr><td>🤖 I enjoy building Discord bots.</td></tr>
+  <tr><td>⚙️ I automate repetitive tasks whenever I can.</td></tr>
+  <tr><td>🎬 I work on creative video projects too.</td></tr>
+</table>
+</div>
 
+---
+
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<p align="center"><img src="https://streak-stats.demolab.com?user=Aastik780&theme=dark&hide_border=true" alt="Aastik's GitHub contribution streak" /></p>
+
+---
+
+<h2 align="center">👾 Contribution Arcade</h2>
+
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man eating Aastik's GitHub contribution graph" src="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph.svg" />
 </picture>
-
-<p align="center"><i><a href="https://github.com/Aastik780/pac-man-contribution-graph">Aastik/pacman-contribution-graph</a></i></p>
-
-
-
-## 🧰 Things I build
-
-- 🎵 **[Pulsee](https://github.com/Aastik780/Discord-music-bot)** — a `~` prefix music bot powered by the most powerful and premium Lavalink: themed now-playing cards, radio & 24/7 mode, audio filters, playlists, and a one-click Windows launcher.
-- 🕹️ **[Pac Man Contribution Graph](https://github.com/Aastik780/pac-man-contribution-graph)** — my GitHub contribution graph turned into an animated Pac-Man arcade, regenerated automatically every day by a GitHub Action.
-
-## 📈 Stats
-
-![Aastik's GitHub stats](https://github-readme-stats.vercel.app/api?username=Aastik780&show_icons=true&theme=dark&hide_border=true)
+</div>
 
 ---
 
-<p align="center">🕹️ <b>Waka waka.</b> Every square above is a day I shipped something.</p>
+<h2 align="center">🎧 What I'm Listening To</h2>
+
+<p align="center"><a href="https://open.spotify.com/user/31wougiwobg77wzr4d7jtxiriwku"><img src="https://img.shields.io/badge/Find%20me%20on-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Aastik Gupta on Spotify" /></a></p>
 
 ---
 
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/Aastik780"><img src="https://img.shields.io/badge/GitHub-Aastik780-181717?style=for-the-badge&logo=github&logoColor=white" alt="Aastik on GitHub" /></a>
+  <a href="https://open.spotify.com/user/31wougiwobg77wzr4d7jtxiriwku"><img src="https://img.shields.io/badge/Spotify-Aastik%20Gupta-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Aastik on Spotify" /></a>
+  <img src="https://img.shields.io/badge/Discord-Terror-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord username: Terror" />
+</p>
+
+<p align="center"><sub>Thanks for stopping by 👋</sub></p>
