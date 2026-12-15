@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=E0245E&center=true&vCenter=true&width=700&height=60&lines=Hey+%F0%9F%91%8B+I'm+Aastik+Gupta;Discord+bots+%7C+Automation+%7C+Creative+projects" alt="Hey, I'm Aastik Gupta — Discord bots, automation, and creative projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=800&pause=12000&color=E0245E&center=true&vCenter=true&width=900&height=60&lines=Hey+%F0%9F%91%8B+I'm+Aastik+Gupta;Discord+bots+%7C+Automation+%7C+Creative+projects" alt="Hey, I'm Aastik Gupta — Discord bots, automation, and creative projects" />
 
 **Developer building Discord bots, automation tools, and fun side quests.**
 
