@@ -1,31 +1,19 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=50e0d31" width="100%" alt="Hey, I'm Aastik Gupta. A pixel sunset over my coding and video editing desk." /></p>
 
-I build Discord bots and automation tools. I also edit gaming videos, so I spend a lot of time switching between a terminal and a timeline.
+<p align="center"><strong>I build Discord bots, automate repetitive tasks and edit gaming videos.</strong></p>
 
-## Selected projects
+<h2 align="center">Selected projects</h2>
 
-**[gh-triage](https://github.com/Aastik780/gh-triage)**  
-A command-line tool that summarizes GitHub issues, applies labels, and ranks them by priority.
+<p align="center">
+  <a href="https://github.com/Aastik780/gh-triage"><img width="412" src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/triage.svg" alt="gh-triage — Summarize, label and prioritize GitHub issues in your terminal." /></a>
+  <a href="https://github.com/Aastik780/pac-man-contribution-graph"><img width="412" src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/arcade.svg" alt="Pac-Man Contribution Graph — Watch a year of GitHub activity turn into a moving maze." /></a>
+</p>
 
-**[Pac-Man Contribution Graph](https://github.com/Aastik780/pac-man-contribution-graph)**  
-I turned a year of commits into a maze. [Watch it run ↓](#contribution-arcade)
+<p align="center"><a href="#contribution-arcade">Watch the arcade ↓</a></p>
 
 <h2 align="center">Tools I use</h2>
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,py,java,nextjs,nodejs,git,aws,github&amp;theme=dark&amp;perline=9" alt="TypeScript, JavaScript, Python, Java, Next.js, Node.js, Git, AWS and GitHub" width="490" /></p>
 
 <h2 align="center">Contribution Arcade</h2>
 
