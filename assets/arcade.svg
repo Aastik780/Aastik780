@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="156" viewBox="0 0 412 156">
+<title>Pac-Man Graph</title>
+<rect x="4" y="4" width="404" height="148" rx="11" fill="#16172e" stroke="#403954"/>
+<g font-family="Arial, sans-serif">
+<text x="25" y="34" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#ffc28c">02 / ARCADE</text>
+<path d="M378 34l10-10m-10 0h10v10" stroke="#ffc28c" fill="none" stroke-width="2"/>
+<text x="24" y="76" font-size="29" font-weight="bold" fill="#fff5df">Pac-Man Graph</text>
+<text x="25" y="106" font-size="16" fill="#cac9df">Watch a year of GitHub activity<tspan x="25" dy="21">turn into a moving maze.</tspan></text>
+</g>
+<g transform="translate(291 43) scale(3.4)" shape-rendering="crispEdges"><path stroke="#a894e7" stroke-width="1.5" fill="none" d="M1 10V5h10v5H6M16 5h8v7h-6v5h6v7h-9v-4M1 16v8h9v-6H6M15 9v5h-4"/><path fill="#ffc28c" d="M1 12h2v2H1zM5 12h2v2H5zM9 12h2v2H9zM13 16h2v2h-2zM20 8h1v1h-1zM5 20h1v1H5z"/><path fill="#ff817e" d="M19 19h4v2h-4zM20 18h2v4h-2z"/><path fill="#75efd2" d="M12 1h1v5h-1zM10 3h5v1h-5z"/></g>
+</svg>
