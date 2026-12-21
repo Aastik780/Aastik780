@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/Aastik780/gh-triage"><img width="412" src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/triage.svg" alt="gh-triage — Summarize, label and prioritize GitHub issues in your terminal." /></a>
   <a href="https://github.com/Aastik780/pac-man-contribution-graph"><img width="412" src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/arcade.svg" alt="Pac-Man Contribution Graph — Watch a year of GitHub activity turn into a moving maze." /></a>
+  <img width="412" src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/pulsee.svg" alt="Pulsee — Discord music bot with playlists and 24/7 radio. Private source code." />
 </p>
 
 <p align="center"><a href="#contribution-arcade">Watch the arcade ↓</a></p>
