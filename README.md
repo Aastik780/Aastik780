@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=moonrise" width="100%" alt="Hey, I’m Aastik Gupta. A moonlit lake and a cabin with a glowing workstation." /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=aurora-flow" width="100%" alt="Hey, I’m Aastik Gupta. Northern lights over a cabin and a rippling moonlit lake." /></p>
 
 <p align="center">I build Discord bots like <strong>Pulsee</strong>, automate GitHub tasks with <a href="https://github.com/Aastik780/gh-triage"><strong>gh-triage</strong></a> and edit gaming videos.</p>
 
