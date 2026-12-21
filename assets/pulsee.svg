@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="156" viewBox="0 0 412 156">
+<title>Pulsee — Discord music bot</title>
+<desc>Pixel headphones with a moving equalizer. Source code is private.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .bar { transform-origin: 0 18px; animation: beat .72s ease-in-out infinite alternate; }
+  @keyframes beat { from { transform: scaleY(.32) } to { transform: scaleY(1) } }
+}
+</style>
+<rect x="4" y="4" width="404" height="148" rx="11" fill="#16172e" stroke="#403954"/>
+<g font-family="Arial, sans-serif">
+<text x="25" y="34" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#ff99bc">03 / DISCORD MUSIC BOT</text>
+<g stroke="#ff99bc" stroke-width="1.6" fill="none"><rect x="377" y="26" width="12" height="9" rx="1.5"/><path d="M379.5 26v-2a3.5 3.5 0 0 1 7 0v2M383 29v3"/></g>
+<text x="24" y="76" font-size="29" font-weight="bold" fill="#fff5df">Pulsee</text>
+<text x="25" y="106" font-size="16" fill="#cac9df">Play music from playlists or<tspan x="25" dy="21">stream radio around the clock.</tspan></text>
+</g>
+<g transform="translate(291 43) scale(3.4)" shape-rendering="crispEdges">
+<path fill="#9987e2" d="M1 17V9h2V6h2V4h3V2h10v2h3v2h2v3h2v8h-2v-6h-2V8h-2V6h-3V5h-6v1H7v2H5v3H3v6Z"/>
+<path fill="#ffd1db" d="M8 2h10v1H8zM5 4h3v1H5zM3 6h2v1H3z"/>
+<path fill="#b65291" d="M1 14h5v9H2v-2H1zM20 14h5v7h-1v2h-4z"/>
+<path fill="#ff99bc" d="M3 13h3v9H3zM20 13h3v9h-3zM1 15h1v5H1zM24 15h1v5h-1z"/>
+<g fill="#75efd2"><path class="bar" d="M8 14h2v4H8z"/><path class="bar" style="animation-delay:-.4s" d="M11 10h2v8h-2z"/><path class="bar" style="animation-delay:-.9s" d="M14 12h2v6h-2z"/><path class="bar" style="animation-delay:-.2s" d="M17 15h1v3h-1z"/></g>
+<path fill="#ffc28c" d="M22 1h1v5h-1zM20 3h5v1h-5zM7 23h2v1H7z"/>
+</g>
+</svg>
