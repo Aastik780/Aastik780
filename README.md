@@ -1,6 +1,6 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=50e0d31" width="100%" alt="Hey, I'm Aastik Gupta. A pixel sunset over my coding and video editing desk." /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=moonrise" width="100%" alt="Hey, I’m Aastik Gupta. A moonlit lake and a cabin with a glowing workstation." /></p>
 
-<p align="center"><strong>I build Discord bots, automate repetitive tasks and edit gaming videos.</strong></p>
+<p align="center">I build Discord bots like <strong>Pulsee</strong>, automate GitHub tasks with <a href="https://github.com/Aastik780/gh-triage"><strong>gh-triage</strong></a> and edit gaming videos.</p>
 
 <h2 align="center">Selected projects</h2>
 
