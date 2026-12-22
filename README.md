@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=aurora-flow" width="100%" alt="Hey, I’m Aastik Gupta. Northern lights over a cabin and a rippling moonlit lake." /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/hello-banner.svg?v=coast" width="100%" alt="Hey, I’m Aastik Gupta. A lighthouse overlooks rolling waves at sunset." /></p>
 
 <p align="center">I build Discord bots like <strong>Pulsee</strong>, automate GitHub tasks with <a href="https://github.com/Aastik780/gh-triage"><strong>gh-triage</strong></a> and edit gaming videos.</p>
 
@@ -10,19 +10,19 @@
   <img width="412" src="https://raw.githubusercontent.com/Aastik780/Aastik780/main/assets/pulsee.svg" alt="Pulsee — Discord music bot with playlists and 24/7 radio. Private source code." />
 </p>
 
-<p align="center"><a href="#contribution-arcade">Watch the arcade ↓</a></p>
-
-<h2 align="center">Tools I use</h2>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,py,java,nextjs,nodejs,git,aws,github&amp;theme=dark&amp;perline=9" alt="TypeScript, JavaScript, Python, Java, Next.js, Node.js, Git, AWS and GitHub" width="490" /></p>
-
-<h2 align="center">Contribution Arcade</h2>
+<details>
+<summary><strong>Watch the Contribution Arcade</strong></summary>
 
 <p align="center">
   <a href="https://github.com/Aastik780/pac-man-contribution-graph"><img src="https://raw.githubusercontent.com/Aastik780/pac-man-contribution-graph/output/pacman-contribution-graph-dark.svg" alt="Pac-Man eating Aastik's GitHub contribution graph" /></a>
   <br />
   <sub><a href="https://github.com/Aastik780/pac-man-contribution-graph">View the repository ↗</a></sub>
 </p>
+</details>
+
+<h2 align="center">Tools I use</h2>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,py,java,nextjs,nodejs,git,aws,github&amp;theme=dark&amp;perline=9" alt="TypeScript, JavaScript, Python, Java, Next.js, Node.js, Git, AWS and GitHub" width="490" /></p>
 
 <h2 align="center">Contribution Streak</h2>
 
